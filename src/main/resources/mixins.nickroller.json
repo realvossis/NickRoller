@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "gg.vossis.nickroller.mixins",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GuiScreenBookAccessor",
+    "GuiScreenBookMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

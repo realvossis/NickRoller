@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "Nick Roller",
+  "description": "Rolls Hypixel's random nick until you get a name you like. Open the random-name book and press R. Settings: Right Shift → Nick Roller.",
+  "authors": ["vossis"],
+  "license": "MIT",
+  "icon": "assets/${mod_id}/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "init": ["gg.vossis.nickroller.NickRollerMod"]
+  },
+  "mixins": ["mixins.${mod_id}.json"],
+  "depends": {
+    "java": ">=${java_version}",
+    "minecraft": "1.8.9",
+    "fabricloader": ">=0.20.1",
+    "osl-entrypoints": ">=0.6.0",
+    "oneconfig": ">=1.9.0",
+    "fabric-language-kotlin": "*"
+  }
+}
