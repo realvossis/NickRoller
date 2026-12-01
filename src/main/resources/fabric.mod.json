@@ -5,6 +5,11 @@
   "name": "Nick Roller",
   "description": "Rolls Hypixel's random nick until you get a name you like. Open the random-name book and press R. Settings: Right Shift → Nick Roller.",
   "authors": ["vossis"],
+  "contact": {
+    "homepage": "https://github.com/realvossis/NickRoller",
+    "sources": "https://github.com/realvossis/NickRoller",
+    "issues": "https://github.com/realvossis/NickRoller/issues"
+  },
   "license": "MIT",
   "icon": "assets/${mod_id}/icon.png",
   "environment": "client",
